@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHANA Z ACADEMY | شانا زاد أكاديمي</title>
+    <meta name="description"
+        content="مؤسسة لصناعة العقول، بناء المهارات، وإطلاق الطاقات الكامنة. تعليم لغات وتكوين احترافي في سطيف.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="brand">
+                <img src="./assets/logo.jpg" alt="Shana Z Academy Logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="ar-brand">شانا زاد أكاديمي</span>
+                    <span class="en-brand">SHANA Z ACADEMY</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#about">هويتنا</a></li>
+                <li><a href="#languages">اللغات</a></li>
+                <li><a href="#methodology">منهجيتنا</a></li>
+                <li><a href="#training">برامج التكوين</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary nav-cta">تواصل معنا</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+            <ul class="mobile-links">
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#about">هويتنا</a></li>
+                <li><a href="#languages">اللغات</a></li>
+                <li><a href="#methodology">منهجيتنا</a></li>
+                <li><a href="#training">برامج التكوين</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#contact" class="btn btn-primary" style="display:inline-block; margin-top:1rem;">تواصل
+                        معنا</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                <div class="hero-badge">التميّز يبدأ من هنا… والاحتراف ينتهي عندنا</div>
+                <h1>ليست مجرد قاعات دراسة…<br><span>بل مؤسسة لصناعة العقول</span></h1>
+                <p>بناء المهارات، وإطلاق الطاقات الكامنة. نحن نؤمن أن النجاح لا يأتي صدفة، بل يُبنى بمنهج، رؤية، وتأطير
+                    احترافي.</p>
+                <div class="hero-actions">
+                    <a href="#languages" class="btn btn-primary btn-lg">استكشف برامجنا <i
+                            class="fa-solid fa-arrow-left"></i></a>
+                    <a href="#contact" class="btn btn-outline btn-lg">احجز مقعدك الآن <i
+                            class="fa-regular fa-calendar-check"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="custom-shape-divider-bottom">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C73.81,42.49,149.47,79.52,226.7,85.51,258.4,87.89,290.47,76.5,321.39,56.44Z"
+                    class="shape-fill" style="display: none;"></path>
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V120H0Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="section-badge">هويتنا</div>
+                    <h2 class="section-title">من نحن في SHANA Z ACADEMY؟</h2>
+                    <p class="lead">مؤسسة تعليمية وتكوينية تأسست بتاريخ 28 أوت 2025.</p>
+                    <p>نؤمن أن النجاح لا يأتي صدفة… بل يُبنى بمنهج، رؤية، وتأطير احترافي. في شانا زاد، نحن لا نعلّم فقط…
+                    </p>
+                    <ul class="about-checkmarks">
+                        <li><i class="fa-solid fa-circle-check"></i> نحن نُؤهّل.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> نحن نُطوّر.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> نحن نصنع الفارق.</li>
+                    </ul>
+                    <div class="about-vision-mission">
+                        <div class="vm-box">
+                            <i class="fa-solid fa-eye vm-icon"></i>
+                            <div>
+                                <h4>رؤيتنا</h4>
+                                <p>أن نصبح مرجعًا وطنيًا في التعليم للتكوين لجيل قوي معرفيًا ومهنيًا.</p>
+                            </div>
+                        </div>
+                        <div class="vm-box">
+                            <i class="fa-solid fa-bullseye vm-icon"></i>
+                            <div>
+                                <h4>رسالتنا</h4>
+                                <p>تمكين الأفراد بالعلم والمهارة لخلق فرص حقيقية للنجاح والتميز.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-wrapper" data-aos="fade-left">
+                    <div class="about-image-card">
+                        <img src="./assets/storefront.jpg" alt="Shana Z Academy Storefront"
+                            class="about-img storefront-img">
+                        <div class="experience-badge">
+                            <span class="exp-number">100%</span>
+                            <span class="exp-text">احترافية<br>وإتقان</span>
+                        </div>
+                    </div>
+                    <div class="decor-blocks"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section class="languages section-padding" id="languages">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="section-badge badge-center">قسم اللغات</div>
+                <h2 class="section-title text-white">من الصفر إلى القمة (A1 → C2)</h2>
+                <p class="section-subtitle text-white">في عالم يعتمد على التواصل، اللغة لم تعد خيارًا… بل ضرورة. نرافقك
+                    في رحلة احترافية متكاملة.</p>
+            </div>
+
+            <!-- Availaible Languages Badges -->
+            <div class="available-languages" data-aos="fade-up" data-aos-delay="100">
+                <span class="lang-tag">العربية</span>
+                <span class="lang-tag">الإنجليزية</span>
+                <span class="lang-tag">الفرنسية</span>
+                <span class="lang-tag">الألمانية</span>
+                <span class="lang-tag">الإسبانية</span>
+                <span class="lang-tag">الإيطالية</span>
+                <span class="lang-tag">التركية</span>
+                <span class="lang-tag">الصينية</span>
+            </div>
+
+            <div class="levels-grid">
+                <!-- Level A1 -->
+                <div class="level-card" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="level-badge level-a">A1</div>
+                    <h3>مبتدئ</h3>
+                    <p>أساسيات اللغة، النطق الصحيح، بناء الجملة.</p>
+                </div>
+                <!-- Level A2 -->
+                <div class="level-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="level-badge level-a">A2</div>
+                    <h3>أساسي</h3>
+                    <p>التواصل البسيط، تطوير المفردات اليومية.</p>
+                </div>
+                <!-- Level B1 -->
+                <div class="level-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="level-badge level-b">B1</div>
+                    <h3>متوسط</h3>
+                    <p>التحدث بثقة، فهم النصوص، التعبير الكتابي.</p>
+                </div>
+                <!-- Level B2 -->
+                <div class="level-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="level-badge level-b">B2</div>
+                    <h3>فوق المتوسط</h3>
+                    <p>نقاشات متقدمة، تحليل نصوص، طلاقة أقوى.</p>
+                </div>
+                <!-- Level C1 -->
+                <div class="level-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="level-badge level-c">C1</div>
+                    <h3>متقدم</h3>
+                    <p>تحكم عالٍ في اللغة، احتراف التعبير والنقاش.</p>
+                </div>
+                <!-- Level C2 -->
+                <div class="level-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="level-badge level-c">C2</div>
+                    <h3>احترافي</h3>
+                    <p>إتقان شبه كامل، قدرة أكاديمية ومهنية عالية.</p>
+                </div>
+            </div>
+
+            <div class="language-footer-msg" data-aos="fade-up">
+                <i class="fa-solid fa-quote-right quote-mark"></i>
+                <p>نخرج من عندنا متعلم قادر ينافس محليًا ودوليًا.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="methodology section-padding" id="methodology">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="section-badge badge-center">التميز التربوي</div>
+                <h2 class="section-title">منهجيتنا القوية</h2>
+                <p class="section-subtitle">نحن نصنع متعلمًا يتكلم بثقة… ليس متعلمًا يخاف من الخطأ.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                    <h4>اختبار تحديد مستوى</h4>
+                    <p>اختبار دقيق لضمان وضعك في المستوى المناسب لقدراتك.</p>
+                </div>
+                <div class="feature-box" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h4>تقسيم عالمي</h4>
+                    <p>مناهج وتقسيم مستويات متوافقة مع المعايير العالمية.</p>
+                </div>
+                <div class="feature-box" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <h4>مجموعات مدروسة</h4>
+                    <p>اعداد مناسبة لضمان الفعالية والمشاركة لكل متدرب.</p>
+                </div>
+                <div class="feature-box" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+                    <h4>محادثة حقيقية</h4>
+                    <p>تركيز كبير على التطبيق والمحادثة وليس فقط القواعد.</p>
+                </div>
+                <div class="feature-box" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h4>أنشطة تفاعلية</h4>
+                    <p>تطبيق عملي وأنشطة محفزة لتسريع عملية التعلم.</p>
+                </div>
+                <div class="feature-box" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h4>تقييم ومتابعة</h4>
+                    <p>متابعة فردية دقيقة وتقييم دوري لرصد التطور الملموس.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Programs & Open Training -->
+    <section class="training section-padding bg-light" id="training">
+        <div class="container">
+            <div class="training-container">
+
+                <!-- Left: Pro Training -->
+                <div class="training-half" data-aos="fade-left">
+                    <div class="section-badge">للمؤسسات والأفراد</div>
+                    <h2 class="section-title">إعداد برامج التكوين الاحترافية</h2>
+                    <p class="mb-4">نقوم بتصميم برامج تكوينية مخصصة موجهة إلى: المؤسسات، الشركات، الإدارات، الجمعيات،
+                        رواد الأعمال، والأفراد.</p>
+
+                    <div class="training-bases">
+                        <div class="base-item">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            <span>تحليل احتياجات دقيق</span>
+                        </div>
+                        <div class="base-item">
+                            <i class="fa-solid fa-location-crosshairs"></i>
+                            <span>أهداف واضحة</span>
+                        </div>
+                        <div class="base-item">
+                            <i class="fa-solid fa-gears"></i>
+                            <span>محتوى عملي وتطبيقي</span>
+                        </div>
+                        <div class="base-item">
+                            <i class="fa-solid fa-ranking-star"></i>
+                            <span>نتائج قابلة للقياس</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Open Training -->
+                <div class="training-half bg-white-card" data-aos="fade-right">
+                    <div class="section-badge bg-primary">فضاء للكفاءات</div>
+                    <h2 class="section-title">التكوين المفتوح</h2>
+                    <p>نؤمن أن كل مهارة تستحق أن تُنقل. نفتح المجال لكل صاحب حرفة لتنظيم تكوين داخل الأكاديمية.</p>
+
+                    <h4 class="mt-4 mb-3">مجالات التكوين المفتوحة:</h4>
+                    <div class="open-fields">
+                        <span class="field-tag">الخياطة</span>
+                        <span class="field-tag">الحرف اليدوية</span>
+                        <span class="field-tag">الإعلام الآلي</span>
+                        <span class="field-tag">التصميم</span>
+                        <span class="field-tag">الطبخ</span>
+                        <span class="field-tag">اللوجستيك</span>
+                        <span class="field-tag">ريادة الأعمال</span>
+                        <span class="field-tag">التنمية البشرية</span>
+                    </div>
+
+                    <div class="we-provide mt-4 we-provide-large">
+                        <p class="mb-3 we-provide-title">إليك الفكرة وعلينا:</p>
+                        <ul class="inline-list large-list">
+                            <li>الفضاء</li>
+                            <li>التنظيم</li>
+                            <li>الإدارة</li>
+                            <li>التأطير</li>
+                            <li>التسويق</li>
+                        </ul>
+                    </div>
+
+                    <div class="extra-training mt-4" data-aos="fade-up">
+                        <p>كما يمكننا إطلاق وتنظيم أي برنامج تكويني جديد وفق متطلبات السوق واحتياجات المتعلمين، لضمان
+                            مواكبة التطور المستمر.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Support Section -->
+    <section class="support section-padding" id="support">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="section-badge badge-center">دروس الدعم الأكاديمي</div>
+                <h2 class="section-title">دروس الدعم لجميع الأطوار – باحترافية</h2>
+                <p class="section-subtitle">في SHANA Z ACADEMY نوفر دروس دعم أكاديمي شامل وموجّه لجميع المستويات</p>
+            </div>
+
+            <div class="support-grid">
+                <!-- Levels Column -->
+                <div class="support-levels" data-aos="fade-left">
+                    <div class="level-box">
+                        <div class="level-box-icon"><i class="fa-solid fa-child-reaching"></i></div>
+                        <h4>الطور الابتدائي</h4>
+                    </div>
+                    <div class="level-box">
+                        <div class="level-box-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                        <h4>الطور المتوسط</h4>
+                    </div>
+                    <div class="level-box">
+                        <div class="level-box-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <h4>الطور الثانوي</h4>
+                    </div>
+                </div>
+
+                <!-- Baccalaureate Column -->
+                <div class="baccalaureate-card" data-aos="fade-right">
+                    <div class="bac-header">
+                        <i class="fa-solid fa-award bac-icon"></i>
+                        <h3>تحضير احترافي لشهادة البكالوريا</h3>
+                    </div>
+                    <p class="bac-intro">برنامج البكالوريا يتضمن:</p>
+                    <ul class="bac-list">
+                        <li><i class="fa-solid fa-circle-check"></i> مراجعة شاملة ومنظمة</li>
+                        <li><i class="fa-solid fa-circle-check"></i> منهجية الإجابة النموذجية</li>
+                        <li><i class="fa-solid fa-circle-check"></i> حل مواضيع سنوات سابقة</li>
+                        <li><i class="fa-solid fa-circle-check"></i> تمارين تطبيقية مكثفة</li>
+                        <li><i class="fa-solid fa-circle-check"></i> اختبارات تجريبية في أجواء تحاكي الامتحان الرسمي
+                        </li>
+                        <li><i class="fa-solid fa-circle-check"></i> متابعة فردية دقيقة لضمان أعلى النتائج</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="support-footer text-center mt-5" data-aos="fade-up">
+                <h4 class="support-quote">نرافق التلميذ خطوة بخطوة نحو التفوق، لا نحو النجاح فقط.</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="section-badge badge-center">خدمات متكاملة</div>
+                <h2 class="section-title">أكثر من مجرد أكاديمية</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Events -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon"><i class="fa-solid fa-calendar-star"></i></div>
+                    <h3>تنظيم التظاهرات</h3>
+                    <p>نتولى تنظيم التظاهرات الاقتصادية، الملتقيات العلمية، النشاطات الفنية، الأيام الدراسية، الورشات
+                        التكوينية، والمؤتمرات.</p>
+                    <ul class="service-list">
+                        <li>تخطيط احترافي</li>
+                        <li>تنفيذ منظم</li>
+                        <li>نجاح مضمون للحدث</li>
+                    </ul>
+                </div>
+
+                <!-- Business Office -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>مكتب الأعمال</h3>
+                    <p>حلول عملية لأفراد ومؤسسات تسعى للنجاح بفضل استشاراتنا الدقيقة.</p>
+                    <ul class="service-list">
+                        <li>إعداد الملفات الإدارية</li>
+                        <li>مرافقة المشاريع والاستشارات</li>
+                        <li>إعداد الدراسات والخطط</li>
+                        <li>تنظيم الأعمال والتسيير</li>
+                    </ul>
+                </div>
+
+                <!-- Removed Academic Support -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us section-padding bg-light" id="why-us">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="section-badge badge-center">🌟 لماذا تختار SHANA Z ACADEMY؟</div>
+                <h2 class="section-title">لأن اختيارك لنا ليس صدفة…</h2>
+            </div>
+
+            <div class="why-us-grid">
+                <div class="why-item" data-aos="fade-up" data-aos-delay="0">
+                    <i class="fa-solid fa-check-double why-icon"></i>
+                    <p>تأطير احترافي قائم على نتائج ملموسة <strong>100%</strong></p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-bolt why-icon"></i>
+                    <p>برامج حديثة تواكب متطلبات العصر</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-user-check why-icon"></i>
+                    <p>متابعة فردية دقيقة لكل متعلم</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-chalkboard-user why-icon"></i>
+                    <p>أساتذة أكفاء وخبرة ميدانية حقيقية</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-solid fa-users-rays why-icon"></i>
+                    <p>مجموعات صغيرة لضمان تركيز أكبر</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fa-solid fa-shield-halved why-icon"></i>
+                    <p>بيئة تعليمية محفزة وآمنة</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="600">
+                    <i class="fa-solid fa-graduation-cap why-icon"></i>
+                    <p>تحضير احترافي للامتحانات الرسمية (BEM – BAC)</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="700">
+                    <i class="fa-solid fa-seedling why-icon"></i>
+                    <p>تطوير المهارات الشخصية إلى جانب المستوى الأكاديمي</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="800">
+                    <i class="fa-solid fa-arrow-trend-up why-icon"></i>
+                    <p>تكوينات متجددة تُواكب تطور السوق</p>
+                </div>
+                <div class="why-item" data-aos="fade-up" data-aos-delay="900">
+                    <i class="fa-solid fa-medal why-icon"></i>
+                    <p>التزام كامل بالجودة والانضباط <strong>100%</strong></p>
+                </div>
+            </div>
+
+            <div class="why-us-footer text-center" data-aos="zoom-in" data-aos-delay="500">
+                <p class="final-quote">🎯 بل قرار نحو مستوى أعلى، ثقة أكبر، ونتائج مضمونة بإذن الله.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keep Contact and Footer logic -->
+    <footer class="footer" id="contact">
+        <div class="container pt-5 pb-5">
+            <div class="footer-grid">
+                <!-- Brand Info -->
+                <div class="footer-col" data-aos="fade-up">
+                    <div class="footer-brand">
+                        <img src="./assets/logo.jpg" alt="Shana Z Academy Logo" class="brand-logo footer-logo">
+                        <div class="brand-text text-white">
+                            <span class="ar-brand d-block">شانا زاد أكاديمي</span>
+                            <span class="en-brand d-block">SHANA Z ACADEMY</span>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray">نصنع متعلمًا يتكلم بثقة. نقدم لك بيئة تعليمية محفزة بأساليب حديثة تلبي كل
+                        تطلعاتك التعليمية والمهنية.</p>
+                </div>
+
+                <!-- Working Hours -->
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="footer-title">أوقات العمل</h4>
+                    <ul class="footer-hours">
+                        <li>
+                            <i class="fa-regular fa-calendar-days text-primary"></i>
+                            <span>من السبت إلى الخميس: <br><strong class="text-white">08:00 صباحًا – 18:00
+                                    مساءً</strong></span>
+                        </li>
+                        <hr class="border-secondary">
+                        <li>
+                            <i class="fa-regular fa-calendar text-primary"></i>
+                            <span>يوم الجمعة: <br><strong class="text-white">14:30 – 17:00</strong></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="footer-title">تواصل معنا</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <a href="tel:0770357268">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <span class="ltr-text">0770 35 72 68</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:shana.z.academy.dz@gmail.com">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <span class="ltr-text">shana.z.academy.dz@gmail.com</span>
+                            </a>
+                        </li>
+                        <li>
+                            <div class="contact-location">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <span>C.O.O.P El Hana – El Hidhab – سطيف</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <!-- Socials -->
+                    <div class="footer-socials mt-4">
+                        <a href="https://www.facebook.com/search/top?q=shana%20z%20academy" target="_blank"
+                            class="social-icon" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/shana.z.academy/" target="_blank" class="social-icon"
+                            title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="mailto:shana.z.academy.dz@gmail.com" class="social-icon" title="Email"><i
+                                class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 جميع الحقوق محفوظة لـ SHANA Z ACADEMY</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
